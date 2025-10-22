@@ -1,0 +1,19 @@
+'''
+nomeclaturas
+PASCALCase
+CamelCase
+--> Snake_Case <--
+Kebab-Case
+
+Comentarios, pode ser usados como apostrofos ou cerquilhas 
+
+
+ Quais são os elementos que compõem um programa?
+
+'''
+# exibe a mensagem na tela
+
+
+print(" Hello World")
+
+input("Muito bem, qual o seu nome? ")
